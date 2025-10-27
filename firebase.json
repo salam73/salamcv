@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "/",
+    "site": "salamcv",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
